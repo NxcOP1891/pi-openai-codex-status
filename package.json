@@ -1,9 +1,9 @@
 {
   "name": "pi-openai-codex-status",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Pi extension that shows OpenAI usage for hourly and weekly subscription limits like Codex with a /status command.",
   "type": "module",
-  "keywords": ["pi-package", "pi-extension", "openai", "codex", "status"],
+  "keywords": ["pi", "pi-package", "pi-extension", "openai", "codex", "status"],
   "license": "MIT",
   "repository": {
     "type": "git",
@@ -18,7 +18,7 @@
     "extensions": ["./extensions"]
   },
   "peerDependencies": {
-    "@mariozechner/pi-coding-agent": "*",
-    "@mariozechner/pi-tui": "*"
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
   }
 }
